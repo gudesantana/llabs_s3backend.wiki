@@ -138,6 +138,7 @@ Agora iremos redirecionar todos os projetos e repositórios para salvar o estado
 Nesse exemplo o bucket usado será o s3-aws-llabs-trf-state-prd.
 O caminho a ser salvo o estado será uma pasta no buket s3backend/terraform.tfstate
 _Obs: Todo ambiente criado em workspace, cria uma pasta no bucket chamada "env:/". Os Projetos que não foram criados utilizando workspaces (Default) será criado na raiz do bucket._
+<img width="223" alt="image" src="https://github.com/user-attachments/assets/293d8be7-6b2d-4894-b1af-c89af26b1312">
 
 * Execute novamente o comando:
 <pre><code>Terraform init</code></pre>
